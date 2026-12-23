@@ -17,6 +17,106 @@
       "officialSource": "https://csrc.nist.gov/pubs/fips/197/final",
       "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.197-upd1",
       "note": "Catalog year is 2001; the DOI and official source identify the 2023 update. The catalog was not edited."
+    },
+    {
+      "doi": "10.1007/3-540-48285-7_33",
+      "title": "Linear Cryptanalysis Method for DES Cipher",
+      "authors": [
+        "Mitsuru Matsui"
+      ],
+      "year": 1994,
+      "venue": "Advances in Cryptology – EUROCRYPT ’93, Lecture Notes in Computer Science 765, Springer",
+      "pages": "386–397",
+      "catalogId": "CL15178",
+      "catalogStatus": "Master Catalog row CL15178 has this DOI and the title, with a page reference appended to the title and no year or authors; OpenAlex gives the year 1994 and the author Mitsuru Matsui.",
+      "citation": "Mitsuru Matsui. Linear Cryptanalysis Method for DES Cipher. Advances in Cryptology – EUROCRYPT ’93, Lecture Notes in Computer Science 765, Springer, 1994, pp. 386–397.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-48285-7_33",
+      "checkedUtc": "2026-12-23",
+      "abstractSource": "OpenAlex holds no abstract for this DOI, and a title search found no other OpenAlex record of the paper with one. The note states only the paper's well-known subject, which its title names, and how it connects to this lab."
+    },
+    {
+      "doi": "10.1007/3-540-38424-3_1",
+      "title": "Differential Cryptanalysis of DES-like Cryptosystems",
+      "authors": [
+        "Eli Biham",
+        "Adi Shamir"
+      ],
+      "year": 1991,
+      "venue": "Advances in Cryptology – CRYPTO ’90, Lecture Notes in Computer Science 537, Springer",
+      "pages": "2–21",
+      "catalogId": "CL13906",
+      "catalogStatus": "Master Catalog row CL13906 has the same DOI, title and first author. Its year, 2007, is the date of the Springer online edition that OpenAlex also reports; the proceedings appeared in 1991, the year cited here.",
+      "citation": "Eli Biham, Adi Shamir. Differential Cryptanalysis of DES-like Cryptosystems. Advances in Cryptology – CRYPTO ’90, Lecture Notes in Computer Science 537, Springer, 1991, pp. 2–21.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-38424-3_1",
+      "checkedUtc": "2026-12-23",
+      "abstractSource": "OpenAlex holds no abstract for this DOI, and a title search found no other OpenAlex record of the paper with one. The note states only the paper's well-known subject, which its title names, and how it connects to this lab."
+    },
+    {
+      "doi": "10.1007/3-540-48285-7_6",
+      "title": "Differentially uniform mappings for cryptography",
+      "authors": [
+        "Kaisa Nyberg"
+      ],
+      "year": 1994,
+      "venue": "Advances in Cryptology – EUROCRYPT ’93, Lecture Notes in Computer Science 765, Springer",
+      "pages": "55–64",
+      "catalogId": "CL19009",
+      "catalogStatus": "Master Catalog row CL19009 has the same DOI, title, first author and year (1994). OpenAlex dates the record 2007, the Springer online edition; the year cited is that of the printed proceedings.",
+      "citation": "Kaisa Nyberg. Differentially Uniform Mappings for Cryptography. Advances in Cryptology – EUROCRYPT ’93, Lecture Notes in Computer Science 765, Springer, 1994, pp. 55–64.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-48285-7_6",
+      "checkedUtc": "2026-12-23",
+      "abstractSource": "OpenAlex holds no abstract for this DOI, and a title search found no other OpenAlex record of the paper with one. The note states only the paper's well-known subject, which its title names, and how it connects to this lab."
+    },
+    {
+      "doi": "10.1007/s00145-001-0003-x",
+      "title": "Attacks on Block Ciphers of Low Algebraic Degree",
+      "authors": [
+        "Thomas Jakobsen",
+        "Lars Ramkilde Knudsen"
+      ],
+      "year": 2001,
+      "venue": "Journal of Cryptology 14(3)",
+      "pages": "197–210",
+      "catalogId": "CL18675",
+      "catalogStatus": "Master Catalog row CL18675 has the same DOI, title, first author and year.",
+      "citation": "Thomas Jakobsen, Lars R. Knudsen. Attacks on Block Ciphers of Low Algebraic Degree. Journal of Cryptology 14(3), 2001, pp. 197–210.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/s00145-001-0003-x",
+      "checkedUtc": "2026-12-23",
+      "abstractSource": "OpenAlex holds no abstract for this DOI, and a title search found no other OpenAlex record of the paper with one. The note states only the paper's well-known subject, which its title names, and how it connects to this lab."
+    },
+    {
+      "doi": "10.1023/A:1008344232130",
+      "title": "Codes, Bent Functions and Permutations Suitable For DES-like Cryptosystems",
+      "authors": [
+        "Claude Carlet",
+        "Pascale Charpin",
+        "Victor A. Zinoviev"
+      ],
+      "year": 1998,
+      "venue": "Designs, Codes and Cryptography 15(2)",
+      "pages": "125–156",
+      "catalogId": "CL17719",
+      "catalogStatus": "Master Catalog row CL17719 has the same DOI, title and year, and no authors; OpenAlex gives Claude Carlet as first author.",
+      "citation": "Claude Carlet, Pascale Charpin, Victor Zinoviev. Codes, Bent Functions and Permutations Suitable for DES-like Cryptosystems. Designs, Codes and Cryptography 15(2), 1998, pp. 125–156.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1023/a:1008344232130",
+      "checkedUtc": "2026-12-23",
+      "abstractSource": "OpenAlex holds no abstract for this DOI, and a title search found no other OpenAlex record of the paper with one. The note states only the paper's well-known subject, which its title names, and how it connects to this lab."
+    },
+    {
+      "doi": "10.1016/0097-3165(76)90024-8",
+      "title": "On “bent” functions",
+      "authors": [
+        "Oscar S. Rothaus"
+      ],
+      "year": 1976,
+      "venue": "Journal of Combinatorial Theory, Series A 20(3)",
+      "pages": "300–305",
+      "catalogId": null,
+      "catalogStatus": "Not in the Master Catalog: no row has this DOI or title.",
+      "citation": "Oscar S. Rothaus. On “Bent” Functions. Journal of Combinatorial Theory, Series A 20(3), 1976, pp. 300–305.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1016/0097-3165(76)90024-8",
+      "checkedUtc": "2026-12-23",
+      "abstractSource": "OpenAlex holds no abstract for this DOI, and a title search found no other OpenAlex record of the paper with one. The note states only the paper's well-known subject, which its title names, and how it connects to this lab."
     }
   ]
 }

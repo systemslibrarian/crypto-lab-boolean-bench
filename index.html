@@ -199,13 +199,35 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>Construction specifications and defensive implementation references for the components named below.</p>
-    <ul>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
+    <ul role="list">
       <li><strong>AES reference construction.</strong> National Institute of Standards and Technology (US). Advanced Encryption Standard (AES). FIPS 197, updated 2023. <a href="https://doi.org/10.6028/NIST.FIPS.197-upd1" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.197-upd1</a>. The defining AES standard for the AES S-box reference case.</li>
+      <li><strong>Original linear cryptanalysis paper.</strong> Mitsuru Matsui. Linear Cryptanalysis Method for DES Cipher. Advances in Cryptology – EUROCRYPT ’93, Lecture Notes in Computer Science 765, Springer, 1994, pp. 386–397. <a href="https://doi.org/10.1007/3-540-48285-7_33" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-48285-7_33</a>. The paper that introduced linear cryptanalysis, applied to DES. It starts from how often a linear relation between an S-box&#39;s input and output bits holds, the count that Exhibit 2&#39;s Walsh spectrum measures and that nonlinearity bounds.</li>
+      <li><strong>Original differential cryptanalysis paper.</strong> Eli Biham, Adi Shamir. Differential Cryptanalysis of DES-like Cryptosystems. Advances in Cryptology – CRYPTO ’90, Lecture Notes in Computer Science 537, Springer, 1991, pp. 2–21. <a href="https://doi.org/10.1007/3-540-38424-3_1" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-38424-3_1</a>. The paper that introduced differential cryptanalysis of DES-like ciphers. It counts, for each input difference of an S-box, how often each output difference occurs: the difference table of Exhibit 3, whose largest entry, δ, caps the probability the attack can get from one S-box.</li>
+      <li><strong>Differential uniformity and the power maps.</strong> Kaisa Nyberg. Differentially Uniform Mappings for Cryptography. Advances in Cryptology – EUROCRYPT ’93, Lecture Notes in Computer Science 765, Springer, 1994, pp. 55–64. <a href="https://doi.org/10.1007/3-540-48285-7_6" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-48285-7_6</a>. Defines differential uniformity, the δ of Exhibits 3 and 5, and works it out for power maps over GF(2^n): the x^(2^k+1) maps behind the lab&#39;s Gold x³ example and the inversion map the AES S-box is built on.</li>
+      <li><strong>Attacks on ciphers of low algebraic degree.</strong> Thomas Jakobsen, Lars R. Knudsen. Attacks on Block Ciphers of Low Algebraic Degree. Journal of Cryptology 14(3), 2001, pp. 197–210. <a href="https://doi.org/10.1007/s00145-001-0003-x" target="_blank" rel="noopener noreferrer">doi:10.1007/s00145-001-0003-x</a>. Introduces the interpolation attack and attacks based on higher-order differentials against ciphers whose S-boxes are simple algebraic functions of low degree, including a prototype cipher proven secure against ordinary differential cryptanalysis: the reason Exhibit 4 measures algebraic degree.</li>
+      <li><strong>Nonlinearity bounds and almost bent maps.</strong> Claude Carlet, Pascale Charpin, Victor Zinoviev. Codes, Bent Functions and Permutations Suitable for DES-like Cryptosystems. Designs, Codes and Cryptography 15(2), 1998, pp. 125–156. <a href="https://doi.org/10.1023/A:1008344232130" target="_blank" rel="noopener noreferrer">doi:10.1023/A:1008344232130</a>. Connects S-boxes that resist linear and differential cryptanalysis with coding theory, and is the lab&#39;s source for the nonlinearity bounds of Exhibit 5, including the odd-n bound that almost bent maps such as the Gold map reach.</li>
+      <li><strong>Original bent functions paper.</strong> Oscar S. Rothaus. On “Bent” Functions. Journal of Combinatorial Theory, Series A 20(3), 1976, pp. 300–305. <a href="https://doi.org/10.1016/0097-3165(76)90024-8" target="_blank" rel="noopener noreferrer">doi:10.1016/0097-3165(76)90024-8</a>. The paper that introduced bent functions, the Boolean functions on an even number of variables whose Walsh coefficients all have the same magnitude. The function x1x2 ⊕ x3x4 in Exhibit 5 is one, and it reaches the bent bound on nonlinearity.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-matsui-line/">Matsui Line</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-biham-lens/">Biham Lens</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-aes-anatomy/">AES Anatomy</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-sleeve-check/">Sleeve Check</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-lightweight-bench/">Lightweight Bench</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-lfsr-forge/">LFSR Forge</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 
 <footer class="scripture-footer">
         <p class="footer-links">

@@ -60,15 +60,6 @@ npm run test:e2e:all # accessibility gate + claims suite (Playwright, builds fir
 npm run test:mutations
 ```
 
-## Related Demos
-
-- [Matsui Line](https://systemslibrarian.github.io/crypto-lab-matsui-line/) — linear cryptanalysis: the bias max|W| bounds.
-- [Biham Lens](https://systemslibrarian.github.io/crypto-lab-biham-lens/) — differential cryptanalysis: the probabilities δ bounds.
-- [AES Anatomy](https://systemslibrarian.github.io/crypto-lab-aes-anatomy/) — the AES S-box inside the whole cipher.
-- [Sleeve Check](https://systemslibrarian.github.io/crypto-lab-sleeve-check/) — S-box provenance.
-- [Lightweight Bench](https://systemslibrarian.github.io/crypto-lab-lightweight-bench/) — 4-bit S-boxes in lightweight ciphers.
-- [LFSR Forge](https://systemslibrarian.github.io/crypto-lab-lfsr-forge/) — single-output Boolean combiners in stream ciphers.
-
 ## Build & Verify
 
 - **Unit tests (Vitest): 21 tests**, including the KATs:
@@ -111,8 +102,29 @@ The largest computation — all 255 Walsh spectra, the full 256 × 256 differenc
 
 <!-- BEGIN GENERATED FURTHER READING -->
 
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
 - **AES reference construction.** National Institute of Standards and Technology (US). Advanced Encryption Standard (AES). FIPS 197, updated 2023. [doi:10.6028/NIST.FIPS.197-upd1](https://doi.org/10.6028/NIST.FIPS.197-upd1). The defining AES standard for the AES S-box reference case.
+- **Original linear cryptanalysis paper.** Mitsuru Matsui. Linear Cryptanalysis Method for DES Cipher. Advances in Cryptology – EUROCRYPT ’93, Lecture Notes in Computer Science 765, Springer, 1994, pp. 386–397. [doi:10.1007/3-540-48285-7_33](https://doi.org/10.1007/3-540-48285-7_33). The paper that introduced linear cryptanalysis, applied to DES. It starts from how often a linear relation between an S-box's input and output bits holds, the count that Exhibit 2's Walsh spectrum measures and that nonlinearity bounds.
+- **Original differential cryptanalysis paper.** Eli Biham, Adi Shamir. Differential Cryptanalysis of DES-like Cryptosystems. Advances in Cryptology – CRYPTO ’90, Lecture Notes in Computer Science 537, Springer, 1991, pp. 2–21. [doi:10.1007/3-540-38424-3_1](https://doi.org/10.1007/3-540-38424-3_1). The paper that introduced differential cryptanalysis of DES-like ciphers. It counts, for each input difference of an S-box, how often each output difference occurs: the difference table of Exhibit 3, whose largest entry, δ, caps the probability the attack can get from one S-box.
+- **Differential uniformity and the power maps.** Kaisa Nyberg. Differentially Uniform Mappings for Cryptography. Advances in Cryptology – EUROCRYPT ’93, Lecture Notes in Computer Science 765, Springer, 1994, pp. 55–64. [doi:10.1007/3-540-48285-7_6](https://doi.org/10.1007/3-540-48285-7_6). Defines differential uniformity, the δ of Exhibits 3 and 5, and works it out for power maps over GF(2^n): the x^(2^k+1) maps behind the lab's Gold x³ example and the inversion map the AES S-box is built on.
+- **Attacks on ciphers of low algebraic degree.** Thomas Jakobsen, Lars R. Knudsen. Attacks on Block Ciphers of Low Algebraic Degree. Journal of Cryptology 14(3), 2001, pp. 197–210. [doi:10.1007/s00145-001-0003-x](https://doi.org/10.1007/s00145-001-0003-x). Introduces the interpolation attack and attacks based on higher-order differentials against ciphers whose S-boxes are simple algebraic functions of low degree, including a prototype cipher proven secure against ordinary differential cryptanalysis: the reason Exhibit 4 measures algebraic degree.
+- **Nonlinearity bounds and almost bent maps.** Claude Carlet, Pascale Charpin, Victor Zinoviev. Codes, Bent Functions and Permutations Suitable for DES-like Cryptosystems. Designs, Codes and Cryptography 15(2), 1998, pp. 125–156. [doi:10.1023/A:1008344232130](https://doi.org/10.1023/A:1008344232130). Connects S-boxes that resist linear and differential cryptanalysis with coding theory, and is the lab's source for the nonlinearity bounds of Exhibit 5, including the odd-n bound that almost bent maps such as the Gold map reach.
+- **Original bent functions paper.** Oscar S. Rothaus. On “Bent” Functions. Journal of Combinatorial Theory, Series A 20(3), 1976, pp. 300–305. [doi:10.1016/0097-3165(76)90024-8](https://doi.org/10.1016/0097-3165(76)90024-8). The paper that introduced bent functions, the Boolean functions on an even number of variables whose Walsh coefficients all have the same magnitude. The function x1x2 ⊕ x3x4 in Exhibit 5 is one, and it reaches the bent bound on nonlinearity.
 
 <!-- END GENERATED FURTHER READING -->
 
-The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Matsui Line](https://systemslibrarian.github.io/crypto-lab-matsui-line/)
+- [Biham Lens](https://systemslibrarian.github.io/crypto-lab-biham-lens/)
+- [AES Anatomy](https://systemslibrarian.github.io/crypto-lab-aes-anatomy/)
+- [Sleeve Check](https://systemslibrarian.github.io/crypto-lab-sleeve-check/)
+- [Lightweight Bench](https://systemslibrarian.github.io/crypto-lab-lightweight-bench/)
+- [LFSR Forge](https://systemslibrarian.github.io/crypto-lab-lfsr-forge/)
+
+<!-- END GENERATED RELATED DEMOS -->
+
+The page and these two lists share `src/reading.json` and `src/related.json`. Run `npm run reading:write` in the application directory after editing either; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
