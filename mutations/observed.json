@@ -1,6 +1,6 @@
 {
-  "ranAt": "2026-11-23T14:57:39.251Z",
-  "baselineBundle": "cc0ac0a318ee7c526cb9d1f88d9d90ec",
+  "ranAt": "2026-12-28T01:25:29.021Z",
+  "baselineBundle": "f87b2529e4b9d22a9065a26eeaeb4cac",
   "restoredBundleMatches": true,
   "killed": 12,
   "total": 12,
@@ -80,7 +80,7 @@
       "bundleHashChanged": true,
       "ownerFailedMutated": true,
       "result": "KILLED",
-      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:122:3 › displayed claims › the negative claim: the APN Gold map scores optimal on every check, and the page says that is not a cipher (5.7s)"
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:122:3 › displayed claims › the negative claim: the APN Gold map scores optimal on every check, and the page says that is not a cipher (5.3s)"
     },
     {
       "id": "M08",
@@ -91,7 +91,7 @@
       "bundleHashChanged": true,
       "ownerFailedMutated": true,
       "result": "KILLED",
-      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:122:3 › displayed claims › the negative claim: the APN Gold map scores optimal on every check, and the page says that is not a cipher (565ms)"
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:122:3 › displayed claims › the negative claim: the APN Gold map scores optimal on every check, and the page says that is not a cipher (266ms)"
     },
     {
       "id": "M09",
@@ -102,7 +102,7 @@
       "bundleHashChanged": true,
       "ownerFailedMutated": true,
       "result": "KILLED",
-      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:152:3 › displayed claims › editing the table retires the measurements, and the page says it did (5.5s)"
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:152:3 › displayed claims › editing the table retires the measurements, and the page says it did (5.3s)"
     },
     {
       "id": "M10",
@@ -113,7 +113,7 @@
       "bundleHashChanged": true,
       "ownerFailedMutated": true,
       "result": "KILLED",
-      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:164:3 › displayed claims › re-selecting the same S-box does not retire a current result (5.7s)"
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:164:3 › displayed claims › re-selecting the same S-box does not retire a current result (5.3s)"
     },
     {
       "id": "M11",
@@ -124,7 +124,7 @@
       "bundleHashChanged": true,
       "ownerFailedMutated": true,
       "result": "KILLED",
-      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:141:3 › displayed claims › the toy cipher: the recovered key really re-encrypts the second pair (recomputed here) (5.6s)"
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:141:3 › displayed claims › the toy cipher: the recovered key really re-encrypts the second pair (recomputed here) (5.3s)"
     },
     {
       "id": "M12",
@@ -135,7 +135,7 @@
       "bundleHashChanged": true,
       "ownerFailedMutated": true,
       "result": "KILLED",
-      "evidence": "✘  1 [a11y] › e2e/a11y.spec.ts:28:3 › no WCAG A/AA violations in dark theme (1.7s)"
+      "evidence": "✘  1 [a11y] › e2e/a11y.spec.ts:28:3 › no WCAG A/AA violations in dark theme (554ms)"
     }
   ]
 }

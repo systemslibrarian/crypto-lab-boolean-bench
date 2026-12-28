@@ -21,6 +21,7 @@ import { execSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { stripVTControlCharacters } from 'node:util';
 
 // Both runners treat the name as a REGULAR EXPRESSION. An unescaped "[00]" in a
 // test name once matched nothing, ran zero tests and passed — the §4.1e hazard —
@@ -98,7 +99,7 @@ export const MUTATIONS = [
   {
     id: 'M10', what: 're-selecting the same S-box re-renders (no-op guard removed)',
     file: 'src/ui/picker.ts',
-    anchor: '    if (select.value === currentId) return;\n',
+    anchor: '    if (select.value === selection.id) return;\n',
     replace: '',
     owner: CLAIM('re-selecting the same S-box does not retire a current result'),
   },
@@ -118,11 +119,13 @@ export const MUTATIONS = [
   },
 ];
 
+// Vitest colours its summary even through a pipe, and the colour codes sit between
+// "Tests" and the count. Strip them here, before anything parses the output.
 const sh = (cmd) => {
   try {
-    return { ok: true, out: execSync(cmd, { encoding: 'utf8', stdio: 'pipe', env: { ...process.env, CI: '1' }, maxBuffer: 64 << 20 }) };
+    return { ok: true, out: stripVTControlCharacters(execSync(cmd, { encoding: 'utf8', stdio: 'pipe', env: { ...process.env, CI: '1' }, maxBuffer: 64 << 20 })) };
   } catch (e) {
-    return { ok: false, out: `${e.stdout ?? ''}${e.stderr ?? ''}` };
+    return { ok: false, out: stripVTControlCharacters(`${e.stdout ?? ''}${e.stderr ?? ''}`) };
   }
 };
 const bundleHash = () => {
