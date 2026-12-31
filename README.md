@@ -62,12 +62,12 @@ npm run test:mutations
 
 ## Build & Verify
 
-- **Unit tests (Vitest): 21 tests**, including the KATs:
-  - AES S-box: S[00] = 63, S[01] = 7c, S[53] = ed and the first row of FIPS 197 Figure 7; SHA-256 of the 256 bytes `c2d8e5ee…08b4f2`; NL 112 (max |W| 32), δ 4, degree 7. GF(2⁸): {57}·{83} = {c1}, {57}·{13} = {fe} (FIPS 197 §4.2).
+- **Unit tests (Vitest): 22 tests**, including the KATs:
+  - AES S-box: S[00] = 63, S[01] = 7c, S[53] = ed and the first row of FIPS 197-upd1 Table 4 (§5.1.1); SHA-256 of the 256 bytes `c2d8e5ee…08b4f2`; NL 112 (max |W| 32), δ 4, degree 7. GF(2⁸): {57}·{83} = {c1}, {57}·{13} = {fe} (FIPS 197 §4.2).
   - Bent x1x2 ⊕ x3x4: every |W| = 4, NL 6. Gold x³ over GF(2⁵) (x⁵ + x² + 1): δ 2, NL 12, a permutation. Inversion over GF(2⁴) (x⁴ + x + 1): δ 4.
   - A second, definitional route for AES (direct correlation sums, explicit difference counting, naive ANF) agrees with the fast transforms.
   - Fail-closed edge cases: constant S-box, non-permutation (metrics still computed), n > 8 refused, wrong length, over-wide entries, non-hex input.
-- **Claims suite (Playwright): 11 tests.** Each re-derives what the page prints by a route the source does not take: NL from the printed coefficient table, δ from the S-box table the intro prints, the ANF by an independent Möbius transform, the toy-cipher key by re-encrypting, plus retirement and a no-op guard. The negative claim is asserted in its fixture state (§4.1d).
+- **Claims suite (Playwright): 12 tests.** Each re-derives what the page prints by a route the source does not take: NL from the printed coefficient table, δ from the S-box table the intro prints, the ANF by an independent Möbius transform, the toy-cipher key by re-encrypting, plus retirement and a no-op guard. The negative claim is asserted in its fixture state (§4.1d).
 - **Mutation ledger: 12 of 12 mutations killed (six in the mathematics, five in what the page claims, one proving the accessibility gate bites)** — run by `scripts/mutate.mjs`, which records each mutation as a concrete patch and counts a kill only if the owning test passed unmutated, the patch applied, the bundle hash moved and the build succeeded. The run's own record is `mutations/observed.json`.
 - **Accessibility gate:** axe-core WCAG 2.1 A/AA plus arithmetic contrast, non-text contrast, reflow at 380px, scroll-region and focus oracles, over every driven state at desktop and phone width. Zero violations. Copied from crypto-lab-schnorr-forge and rewritten for this lab.
 

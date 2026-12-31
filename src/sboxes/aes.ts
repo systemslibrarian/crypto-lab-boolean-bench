@@ -27,7 +27,7 @@ export function aesSBoxTable(): number[] {
   return t;
 }
 
-/** FIPS 197 values checked before the table is used (Figure 7 entries and §5.1.1's {53} → {ed}). */
+/** FIPS 197 values checked before the table is used (Table 4 entries and §5.1.1's {53} → {ed}, FIPS 197-upd1). */
 export const FIPS197_SPOT_CHECKS: ReadonlyArray<readonly [number, number]> = [
   [0x00, 0x63],
   [0x01, 0x7c],

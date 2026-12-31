@@ -55,7 +55,7 @@ export function refDegree(table: readonly number[], n: number, m: number): numbe
   return deg;
 }
 
-/** The AES S-box from FIPS 197 Figure 7, first row only — a published vector, not a computation. */
+/** The AES S-box from FIPS 197-upd1 Table 4 (§5.1.1), first row only — a published vector, not a computation. */
 export const FIPS197_ROW0 = [
   0x63, 0x7c, 0x77, 0x7b, 0xf2, 0x6b, 0x6f, 0xc5, 0x30, 0x01, 0x67, 0x2b, 0xfe, 0xd7, 0xab, 0x76,
 ];
